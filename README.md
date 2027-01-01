@@ -1,12 +1,12 @@
 <div align="center">
 
   <h1>⚡ Ibrahem Mohamed Khalil</h1>
-  <h3><b>Senior Mobile Architect & Principal Cross-Platform Engineer</b></h3>
-  <p><i>Architecting Resilient Flutter & Native Android Ecosystems • Multi-Module Clean Architecture • White-Label CI/CD</i></p>
+  <h3><b>Senior Mobile Developer | Android, Flutter &amp; KMP</b></h3>
+  <p><i>9+ Years Native Android (Kotlin, Jetpack Compose) • 3+ Years Cross-Platform (Flutter, KMP, CMP) • Multi-Module Clean Architecture &amp; CI/CD</i></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Experience-8%2B%20Years-0284C7?style=for-the-badge&logo=android&logoColor=white" alt="Experience" />
-    <img src="https://img.shields.io/badge/Focus-Flutter%20%26%20Native%20Android-7C3AED?style=for-the-badge&logo=flutter&logoColor=white" alt="Focus" />
+    <img src="https://img.shields.io/badge/Experience-9%2B%20Years-0284C7?style=for-the-badge&logo=android&logoColor=white" alt="Experience" />
+    <img src="https://img.shields.io/badge/Focus-Android%2C%20Flutter%20%26%20KMP-7C3AED?style=for-the-badge&logo=flutter&logoColor=white" alt="Focus" />
     <img src="https://img.shields.io/badge/Architecture-Clean%20%26%20Multi--Module-059669?style=for-the-badge&logo=databricks&logoColor=white" alt="Architecture" />
     <img src="https://img.shields.io/badge/Quality-80%25%2B%20TDD%20Coverage-E11D48?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality" />
   </p>
@@ -21,39 +21,40 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <h3>🏆 8+ Years</h3>
-      <p><b>Production Engineering</b><br/><i>Enterprise Flutter & Native Android</i></p>
+      <h3>🏆 9+ Years</h3>
+      <p><b>Mobile Engineering</b><br/><i>9 Yrs Android • 3 Yrs Flutter &amp; KMP/CMP</i></p>
     </td>
     <td align="center" width="25%">
-      <h3>🏢 20+ Apps</h3>
-      <p><b>White-Label Ecosystem</b><br/><i>Single-Engine Multi-Tenant CI/CD</i></p>
+      <h3>🏢 25+ Apps</h3>
+      <p><b>White-Label Ecosystem</b><br/><i>Multi-Module &amp; Fastlane CI/CD</i></p>
     </td>
     <td align="center" width="25%">
       <h3>⚡ -40% Startup</h3>
-      <p><b>Performance Gains</b><br/><i>Baseline Profiles & Compose Opt.</i></p>
+      <p><b>Performance Gains</b><br/><i>Baseline Profiles &amp; Compose Migration</i></p>
     </td>
     <td align="center" width="25%">
       <h3>🛡️ 80%+ Coverage</h3>
-      <p><b>Automated Quality</b><br/><i>Unit, Widget, MockK & Golden Tests</i></p>
+      <p><b>Automated Quality</b><br/><i>JUnit 5, MockK, Turbine &amp; Widget Tests</i></p>
     </td>
   </tr>
 </table>
 </div>
 
 ```yaml
-# ─── Principal Engineering Specification ──────────────────────────────────────
+# ─── Engineering Profile ──────────────────────────────────────────────────────
 engineer: "Ibrahem Mohamed Khalil"
+location: "Alexandria, Egypt"
 current_roles:
-  - "Senior Mobile Developer @ Devo Inv (Jan 2026 – Present)"
-  - "Senior Cross-Platform Consultant @ Freelance (Jan 2023 – Present)"
-education: "B.Sc. in Management Information Systems — Alexandria University"
+  - "Mobile Developer & Android Developer @ Devo Inv (Jan 2026 – Present)"
+  - "Mobile Developer (Part-Time / Consulting) @ Freelance (Jan 2023 – Present)"
+education: "Bachelor of Management Information Systems — Alexandria University (2017)"
 
 architectural_pillars:
-  cross_platform_native: ["Flutter (Dart)", "Native Android (Kotlin/Java)", "Jetpack Compose", "KMP"]
-  state_and_patterns:    ["Clean Architecture", "Multi-Module", "BLoC / Cubit", "Riverpod", "MVI / MVVM"]
-  offline_first_data:    ["Drift (SQLite)", "Room Database", "Hive / Isar", "Encrypted Shared Storage"]
-  enterprise_security:   ["OAuth2 / JWT", "SSL/TLS Certificate Pinning", "Stripe Billing SDK", "MethodChannels"]
-  release_automation:    ["GitHub Actions", "Fastlane Flavors", "Google Play Console", "App Store Connect"]
+  cross_platform_native: ["Kotlin", "Dart", "Flutter", "KMP / CMP", "Jetpack Compose", "Java"]
+  state_and_patterns:    ["Clean Architecture", "Multi-Module", "BLoC / Cubit", "StateFlow", "Riverpod", "MVVM / MVI"]
+  offline_first_data:    ["Room", "DataStore", "Drift (SQLite)", "SQLDelight", "Hive", "Secure Storage"]
+  enterprise_security:   ["OAuth2 / JWT", "SSL/TLS Pinning", "Stripe SDK", "MethodChannel / EventChannel"]
+  release_automation:    ["GitHub Actions", "Fastlane", "Google Play Console", "App Store Connect"]
 ```
 
 ---
@@ -61,7 +62,7 @@ architectural_pillars:
 ## 🏛️ System Architecture & CI/CD Blueprints
 
 ### 1. Clean Architecture & Offline-First Data Flow
-Every application is engineered with strict **Unidirectional Data Flow (UDF)**, complete domain isolation, and **Offline-First** persistence to guarantee 100% data integrity under unstable network conditions.
+Every application is engineered with strict **Unidirectional Data Flow (UDF)**, clean module boundaries, and **Offline-First** persistence to keep data reliable on unstable networks.
 
 ```mermaid
 flowchart LR
@@ -82,9 +83,9 @@ flowchart LR
     subgraph DATA ["🔄 Data & Native Layer"]
         direction TB
         R["Repository Orchestrator<br/>(Single Source of Truth)"]
-        L["💾 Local: Drift • Room • Hive"]
-        N["🌐 Remote: Dio • Retrofit • gRPC"]
-        P["🔌 Native: MethodChannels • Stripe"]
+        L["💾 Local: Room • DataStore • Drift • SQLDelight"]
+        N["🌐 Remote: Retrofit • OkHttp • Dio • Ktor"]
+        P["🔌 Native: MethodChannel • EventChannel • Stripe"]
         R --> L & N & P
     end
 
@@ -97,14 +98,14 @@ flowchart LR
 ```
 
 ### 2. Multi-Tenant White-Label Release Factory
-Automated single-engine pipeline capable of branding, testing, signing, and deploying **20+ commercial fitness studio apps** simultaneously:
+Automated single-codebase pipeline powering branding, testing, signing, and parallel releases for **25+ production client apps** across Europe:
 
 ```mermaid
 flowchart LR
-    A["📦 Core Monorepo<br/>Shared UI & Domain"] ==> B["🎨 Flavor Engine<br/>Dynamic Themes & Assets"]
-    B ==> C["🧪 Quality Gate<br/>80%+ Unit & Golden Tests"]
+    A["📦 Core Monorepo<br/>Multi-Module UI & Domain"] ==> B["🎨 Flavor Engine<br/>Dynamic Themes & Assets"]
+    B ==> C["🧪 CI Quality Gate<br/>JUnit 5, MockK & UI Tests"]
     C ==> D["🚀 Fastlane & GH Actions<br/>Automated Signing"]
-    D ==> E["📲 Store Release<br/>20+ Production Apps"]
+    D ==> E["📲 Store Release<br/>25+ Production Apps"]
 
     style A fill:#1E293B,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
     style B fill:#311042,stroke:#E879F9,stroke-width:2px,color:#F8FAFC
@@ -120,47 +121,48 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 Cross-Platform & Native UI</h4>
+      <h4>📱 Languages &amp; Cross-Platform</h4>
       <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android_Native-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
+        <img src="https://img.shields.io/badge/KMP_%2F_CMP-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+        <img src="https://img.shields.io/badge/Android_Native-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/KMP-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+        <img src="https://img.shields.io/badge/Coroutines_%2F_RxJava-7F52FF?style=for-the-badge" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏛️ Architecture, State & DI</h4>
+      <h4>🏛️ Architecture, State &amp; DI</h4>
       <p>
         <img src="https://img.shields.io/badge/Clean_Architecture-059669?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/BLoC_/_Cubit-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Riverpod-0175C2?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/MVVM_/_MVI-7C3AED?style=for-the-badge" />
         <img src="https://img.shields.io/badge/Multi--Module-EA580C?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/Hilt_/_Koin-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
-        <img src="https://img.shields.io/badge/GetIt_/_Injectable-0284C7?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/GoRouter_/_AutoRoute-4F46E5?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/BLoC_%2F_Cubit-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/StateFlow_%2F_Riverpod-0175C2?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/MVVM_%2F_MVI-7C3AED?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Hilt_%2F_Dagger_2-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
+        <img src="https://img.shields.io/badge/Koin_%2F_GetIt-0284C7?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/GoRouter_%2F_Deep_Linking-4F46E5?style=for-the-badge" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 Networking, Persistence & Bridges</h4>
+      <h4>🌐 Networking, Storage &amp; Native Interop</h4>
       <p>
-        <img src="https://img.shields.io/badge/Dio_/_Retrofit-2563EB?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Retrofit_%2F_OkHttp-2563EB?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Dio_%2F_Ktor-0284C7?style=for-the-badge" />
         <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
-        <img src="https://img.shields.io/badge/gRPC_/_Protobuf-244C5A?style=for-the-badge" />
         <img src="https://img.shields.io/badge/WebSockets-1E293B?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/Drift_/_Room_DB-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Hive_/_Isar-F59E0B?style=for-the-badge&logoColor=black" />
-        <img src="https://img.shields.io/badge/MethodChannels-02569B?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Room_%2F_DataStore-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drift_%2F_SQLDelight-0F766E?style=for-the-badge&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Hive_%2F_Secure_Storage-F59E0B?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Method_%26_EventChannel-02569B?style=for-the-badge" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🚀 DevOps, Cloud, Billing & QA</h4>
+      <h4>🚀 CI/CD, Cloud, Payments &amp; Testing</h4>
       <p>
         <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
         <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" />
@@ -168,7 +170,8 @@ flowchart LR
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
         <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" />
         <img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
-        <img src="https://img.shields.io/badge/JUnit5_•_MockK_•_Golden-10B981?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/JUnit5_%E2%80%A2_MockK_%E2%80%A2_Turbine-10B981?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Compose_%26_Widget_Tests-059669?style=for-the-badge" />
       </p>
     </td>
   </tr>
@@ -176,44 +179,77 @@ flowchart LR
 
 ---
 
-## 🏆 Flagship Architectural Case Studies
+## 🏆 Selected Projects & Case Studies
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🏋️‍♂️ ClassFit & ClassFit Business</h3>
+      <h3>🏋️‍♂️ ClassFit &amp; ClassFit Business</h3>
       <p>
         <img src="https://img.shields.io/badge/Role-Senior_Android_Dev-7C3AED?style=flat-square" />
-        <img src="https://img.shields.io/badge/Domain-FinTech_&_Fitness-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Kotlin_%26_Compose-0284C7?style=flat-square" />
       </p>
       <ul>
-        <li>Spearheaded mobile engineering for a global fitness & studio management platform serving <b>thousands of daily active users</b>.</li>
-        <li>Engineered real-time class booking engines, calendar sync, and <b>Stripe SDK</b> tokenized recurring subscriptions.</li>
-        <li>Architected an <b>offline-first Room & encrypted persistence layer</b> guaranteeing zero data loss during live studio check-ins.</li>
+        <li>Built real-time class booking, calendar syncing, and recurring <b>Stripe SDK</b> subscriptions for a fitness platform used daily by <b>thousands of active users</b>.</li>
+        <li>Engineered <b>offline-first studio check-ins</b> with Room, DataStore, and encrypted storage.</li>
+        <li>Secured customer and business apps with OAuth2, JWT, and SSL/TLS certificate pinning.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>🏭 20+ White-Label Studio Suite</h3>
+      <h3>🏭 Multi-Tenant White-Label Suite</h3>
       <p>
-        <img src="https://img.shields.io/badge/Role-Lead_Architect-059669?style=flat-square" />
-        <img src="https://img.shields.io/badge/Scale-20+_Production_Apps-E11D48?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-Senior_Android_Dev-059669?style=flat-square" />
+        <img src="https://img.shields.io/badge/Scale-25%2B_Client_Apps-E11D48?style=flat-square" />
       </p>
       <ul>
-        <li>Architected a single-engine multi-tenant ecosystem powering <b>20+ commercial brands</b> (<i>Wright Way, Elucidate, Sculpt Club, Peak Pilates, LV Fitness</i>).</li>
-        <li>Built dynamic runtime theming, automated asset injection, and parameterized <b>Fastlane CI/CD</b> build flavors.</li>
-        <li>Slashed multi-brand release overhead from days to minutes across Android & iOS.</li>
+        <li>Engineered a single-codebase white-label setup for <b>23 fitness studio apps</b> (part of the 25+ client apps ecosystem, including <i>Wright Way Fitness, Elucidate Studio, The Sculpt Club Pilates, Peak Pilates, and LV Fitness</i>).</li>
+        <li>Configured dynamic Material Design 3 theming, environment-based assets, and <b>Fastlane + GitHub Actions</b> build flavors for parallel releases.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>🎬 Eleven EdTech Streaming</h3>
+      <h3>🎬 Eleven App</h3>
       <p>
         <img src="https://img.shields.io/badge/Role-Senior_Mobile_Engineer-0284C7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Domain-Media_&_EdTech-F59E0B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Android_%26_Kotlin-F59E0B?style=flat-square" />
       </p>
       <ul>
-        <li>Built responsive cross-platform interfaces and custom low-latency media playback pipelines for structured video curricula.</li>
-        <li>Engineered background caching and encrypted chunk storage enabling uninterrupted <b>offline video learning</b>.</li>
-        <li>Optimized memory management and frame rendering for smooth playback across low-end devices.</li>
+        <li>Built responsive video playback screens and local caching pipelines enabling students to watch lessons <b>offline with low buffering</b>.</li>
+        <li>Optimized playback reliability and rendering performance across diverse Android devices.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛍️ Ciel Étoilé (E-Commerce)</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Role-Freelance-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Flutter_%26_Dart-02569B?style=flat-square" />
+      </p>
+      <ul>
+        <li>Built the cross-platform shopping app for <a href="https://cieletoile-eg.com">Ciel Étoilé Egypt</a> with seasonal collections, color/size variants, and fast search.</li>
+        <li>Implemented <b>Arabic (RTL) / English (LTR)</b> localization, persistent cart, promo-code checkout, and order tracking.</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏗️ <a href="https://github.com/ibrahemk/kitchen_factory">Kitchen Factory</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Role-Freelance-059669?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Flutter_%26_Clean_Arch-02569B?style=flat-square" />
+      </p>
+      <ul>
+        <li>Built a cross-platform Flutter app using <b>Clean Architecture</b> with strict separation across presentation, domain, and data layers.</li>
+        <li>Integrated REST APIs and local SQLite persistence for factory production workflows and reporting.</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📋 <a href="https://github.com/ibrahemk/micor_repoter">Micro Reporter</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Role-Freelance-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Flutter_%26_Offline_Sync-02569B?style=flat-square" />
+      </p>
+      <ul>
+        <li>Built a field and operational reporting app with structured data capture forms and local persistence.</li>
+        <li>Implemented <b>background API synchronization</b> for reliable reporting in low-connectivity field environments.</li>
       </ul>
     </td>
   </tr>
@@ -225,14 +261,16 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    E1["<b>2019 – 2020</b><br/>Mid-Senior Mobile Dev<br/><b>Easy Index</b><br/><i>REST & WebSockets</i>"]
-    E2["<b>2019 – 2022</b><br/>Mid-Senior Android Dev<br/><b>Venture Appital</b><br/><i>OAuth2, Room & 80% TDD</i>"]
-    E3["<b>2022 – 2026</b><br/>Senior Android Dev<br/><b>Venture Appital</b><br/><i>Compose, -40% Startup & Stripe</i>"]
-    E4["<b>2023 – Present</b><br/>Senior Mobile Consultant<br/><b>Global Freelance</b><br/><i>Flutter, KMP & Native Bridges</i>"]
-    E5["<b>2026 – Present</b><br/>Senior Mobile Developer<br/><b>Devo Inv</b><br/><i>Enterprise Flutter & CI/CD</i>"]
+    E0["<b>2017 – 2019</b><br/>Junior Android Dev<br/><b>Venture Appital</b><br/><i>Java, Kotlin &amp; REST</i>"]
+    E1["<b>2019 – 2020</b><br/>Mid-Senior Mobile Dev<br/><b>Easy Index</b><br/><i>REST &amp; WebSockets</i>"]
+    E2["<b>2019 – 2022</b><br/>Mid-Senior Android Dev<br/><b>Venture Appital</b><br/><i>OAuth2, Room &amp; 80% TDD</i>"]
+    E3["<b>2022 – 2026</b><br/>Senior Android Dev<br/><b>Venture Appital</b><br/><i>Compose, -40% Startup &amp; 25+ Apps</i>"]
+    E4["<b>2023 – Present</b><br/>Mobile Dev Consultant<br/><b>Freelance</b><br/><i>Flutter, KMP/CMP &amp; Multi-Module</i>"]
+    E5["<b>2026 – Present</b><br/>Mobile &amp; Android Dev<br/><b>Devo Inv</b><br/><i>Flutter Migration &amp; CI/CD</i>"]
 
-    E1 ==> E2 ==> E3 ==> E4 ==> E5
+    E0 ==> E1 ==> E2 ==> E3 ==> E4 ==> E5
 
+    style E0 fill:#0F172A,stroke:#475569,stroke-width:2px,color:#F8FAFC
     style E1 fill:#1E293B,stroke:#64748B,stroke-width:2px,color:#F8FAFC
     style E2 fill:#1E1B4B,stroke:#818CF8,stroke-width:2px,color:#F8FAFC
     style E3 fill:#3B0764,stroke:#C084FC,stroke-width:2px,color:#F8FAFC
@@ -257,8 +295,8 @@ flowchart LR
 ---
 
 <div align="center">
-  <h3>🤝 Let's Connect & Architect Scalable Mobile Products</h3>
-  <p><i>Available for Senior / Principal Mobile Architecture, Enterprise Flutter & Native Android Leadership</i></p>
+  <h3>🤝 Let's Connect &amp; Build Scalable Mobile Products</h3>
+  <p><i>Senior Mobile Developer • Android (Kotlin, Jetpack Compose), Flutter &amp; Kotlin Multiplatform (KMP/CMP)</i></p>
   <p>
     <a href="https://www.linkedin.com/in/ibrahem-khaleel-b0a137145">
       <img src="https://img.shields.io/badge/LinkedIn-Ibrahem_Khalil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -269,6 +307,5 @@ flowchart LR
     <a href="https://github.com/ibrahemk">
       <img src="https://img.shields.io/badge/GitHub-@ibrahemk-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
- 
   </p>
 </div>
