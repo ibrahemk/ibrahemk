@@ -7,7 +7,7 @@
   <p>
     <img src="https://img.shields.io/badge/Experience-9%2B%20Years-0284C7?style=for-the-badge&logo=android&logoColor=white" alt="Experience" />
     <img src="https://img.shields.io/badge/Focus-Android%2C%20Flutter%20%26%20KMP-7C3AED?style=for-the-badge&logo=flutter&logoColor=white" alt="Focus" />
-    <img src="https://img.shields.io/badge/Architecture-Clean%20%26%20Multi--Module-059669?style=for-the-badge&logo=databricks&logoColor=white" alt="Architecture" />
+    <img src="https://img.shields.io/badge/Google_Play-30%20Live%20Apps-3DDC84?style=for-the-badge&logo=google-play&logoColor=black" alt="Google Play Apps" />
     <img src="https://img.shields.io/badge/Quality-80%25%2B%20TDD%20Coverage-E11D48?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality" />
   </p>
 
@@ -25,8 +25,8 @@
       <p><b>Mobile Engineering</b><br/><i>9 Yrs Android • 3 Yrs Flutter &amp; KMP/CMP</i></p>
     </td>
     <td align="center" width="25%">
-      <h3>🏢 25+ Apps</h3>
-      <p><b>White-Label Ecosystem</b><br/><i>Multi-Module &amp; Fastlane CI/CD</i></p>
+      <h3>📲 30 Live Apps</h3>
+      <p><b>Google Play Portfolio</b><br/><i>2 Core + 28 White-Label Studio Apps</i></p>
     </td>
     <td align="center" width="25%">
       <h3>⚡ -40% Startup</h3>
@@ -98,14 +98,14 @@ flowchart LR
 ```
 
 ### 2. Multi-Tenant White-Label Release Factory
-Automated single-codebase pipeline powering branding, testing, signing, and parallel releases for **25+ production client apps** across Europe:
+Automated single-codebase pipeline powering branding, testing, signing, and parallel releases for **30 live production apps** on Google Play:
 
 ```mermaid
 flowchart LR
     A["📦 Core Monorepo<br/>Multi-Module UI & Domain"] ==> B["🎨 Flavor Engine<br/>Dynamic Themes & Assets"]
     B ==> C["🧪 CI Quality Gate<br/>JUnit 5, MockK & UI Tests"]
     C ==> D["🚀 Fastlane & GH Actions<br/>Automated Signing"]
-    D ==> E["📲 Store Release<br/>25+ Production Apps"]
+    D ==> E["📲 Google Play<br/>30 Live Production Apps"]
 
     style A fill:#1E293B,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
     style B fill:#311042,stroke:#E879F9,stroke-width:2px,color:#F8FAFC
@@ -184,7 +184,7 @@ flowchart LR
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🏋️‍♂️ ClassFit &amp; ClassFit Business</h3>
+      <h3>🏋️‍♂️ <a href="https://play.google.com/store/apps/details?id=com.appital.classfit.client">ClassFit</a> &amp; <a href="https://play.google.com/store/apps/details?id=com.appital.classfit">Business</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Role-Senior_Android_Dev-7C3AED?style=flat-square" />
         <img src="https://img.shields.io/badge/Stack-Kotlin_%26_Compose-0284C7?style=flat-square" />
@@ -196,13 +196,13 @@ flowchart LR
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>🏭 Multi-Tenant White-Label Suite</h3>
+      <h3>🏭 <a href="https://play.google.com/store/apps/dev?id=5234512184934769300">Multi-Tenant White-Label Suite</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Role-Senior_Android_Dev-059669?style=flat-square" />
-        <img src="https://img.shields.io/badge/Scale-25%2B_Client_Apps-E11D48?style=flat-square" />
+        <img src="https://img.shields.io/badge/Live-30_Google_Play_Apps-E11D48?style=flat-square" />
       </p>
       <ul>
-        <li>Engineered a single-codebase white-label setup for <b>23 fitness studio apps</b> (part of the 25+ client apps ecosystem, including <i>Wright Way Fitness, Elucidate Studio, The Sculpt Club Pilates, Peak Pilates, and LV Fitness</i>).</li>
+        <li>Engineered a single-codebase white-label Android ecosystem powering <b>28 branded fitness &amp; wellness studio apps</b> alongside the 2 core ClassFit apps.</li>
         <li>Configured dynamic Material Design 3 theming, environment-based assets, and <b>Fastlane + GitHub Actions</b> build flavors for parallel releases.</li>
       </ul>
     </td>
@@ -257,6 +257,31 @@ flowchart LR
 
 ---
 
+## 📲 Published Android Apps on Google Play (30 Live Apps)
+
+All **30 Android applications** published under the [**ClassFit Technologies Google Play Developer Portfolio**](https://play.google.com/store/apps/dev?id=5234512184934769300) were engineered and shipped through my Multi-Module Android &amp; Fastlane white-label architecture:
+
+### Core Platform Apps
+- [**ClassFit**](https://play.google.com/store/apps/details?id=com.appital.classfit.client) — Client booking, schedules, memberships &amp; Stripe payments
+- [**ClassFit for Business**](https://play.google.com/store/apps/details?id=com.appital.classfit) — Studio management, attendance check-ins &amp; business operations
+
+### Branded White-Label Studio Apps (28 Live Apps)
+
+| | | |
+| :--- | :--- | :--- |
+| [BOx Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.BOxStudio) | [Murphy Fitness](https://play.google.com/store/apps/details?id=com.appital.classfit.MurphyFitness) | [Oak and Core](https://play.google.com/store/apps/details?id=com.appital.classfit.OakandCore) |
+| [StrongHer Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.StrongHer) | [London Ballet Classes](https://play.google.com/store/apps/details?id=com.appital.classfit.LondonBalletClasses) | [Studio Move](https://play.google.com/store/apps/details?id=com.appital.classfit.StudioMove) |
+| [Kore Reformer Garstang](https://play.google.com/store/apps/details?id=com.appital.classfit.KoreReformerGarstang) | [Kore Reformer Blackpool](https://play.google.com/store/apps/details?id=com.appital.classfit.KoreReformerBlackpool) | [Kore Reformer Lancaster](https://play.google.com/store/apps/details?id=com.appital.classfit.KoreReformerLancaster) |
+| [The Willow Centre](https://play.google.com/store/apps/details?id=com.appital.classfit.TheWillowCentre) | [Happy Hour Fitness](https://play.google.com/store/apps/details?id=com.appital.classfit.HappyHourFitness) | [Club Reformer Studios](https://play.google.com/store/apps/details?id=com.appital.classfit.ClubReformerStudios) |
+| [Cloud Nine Active](https://play.google.com/store/apps/details?id=com.appital.classfit.CloudNine) | [Wright Way Fitness](https://play.google.com/store/apps/details?id=com.appital.classfit.WrightWayFitness) | [Elucidate Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.ElucidateStudio) |
+| [The Sculpt Club Pilates](https://play.google.com/store/apps/details?id=com.appital.classfit.TheSculptClubPilates) | [Fierce Fit Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.FierceFitStudio) | [Solitude Pilates](https://play.google.com/store/apps/details?id=com.appital.classfit.SolitudePilates) |
+| [LV Fitness Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.LVFitnessStudio) | [Enhance Fitness Pitt Town](https://play.google.com/store/apps/details?id=com.appital.classfit.EnhanceFitness) | [Vibe &amp; Pointe Barre](https://play.google.com/store/apps/details?id=com.appital.classfit.VibePointeBarre) |
+| [XIDANCEUK](https://play.google.com/store/apps/details?id=com.appital.classfit.XIDance) | [Lavish Glow Pilates Studio](https://play.google.com/store/apps/details?id=com.appital.classfit.LGPS) | [Pure Boxing](https://play.google.com/store/apps/details?id=com.appital.classfit.Pboxing) |
+| [Physio Pilates NP](https://play.google.com/store/apps/details?id=com.appital.classfit.PPNP) | [Four Physio &amp; Health](https://play.google.com/store/apps/details?id=com.appital.classfit.FourPH) | [Studio TwentyFive](https://play.google.com/store/apps/details?id=com.appital.classfit.StudioTF) |
+| [Soul Seed Yoga](https://play.google.com/store/apps/details?id=com.appital.classfit.soulseedyoga) | [Browse Full Portfolio →](https://play.google.com/store/apps/dev?id=5234512184934769300) | |
+
+---
+
 ## 📈 Career Progression
 
 ```mermaid
@@ -264,7 +289,7 @@ flowchart LR
     E0["<b>2017 – 2019</b><br/>Junior Android Dev<br/><b>Venture Appital</b><br/><i>Java, Kotlin &amp; REST</i>"]
     E1["<b>2019 – 2020</b><br/>Mid-Senior Mobile Dev<br/><b>Easy Index</b><br/><i>REST &amp; WebSockets</i>"]
     E2["<b>2019 – 2022</b><br/>Mid-Senior Android Dev<br/><b>Venture Appital</b><br/><i>OAuth2, Room &amp; 80% TDD</i>"]
-    E3["<b>2022 – 2026</b><br/>Senior Android Dev<br/><b>Venture Appital</b><br/><i>Compose, -40% Startup &amp; 25+ Apps</i>"]
+    E3["<b>2022 – 2026</b><br/>Senior Android Dev<br/><b>Venture Appital</b><br/><i>Compose, -40% Startup &amp; 30 Live Apps</i>"]
     E4["<b>2023 – Present</b><br/>Mobile Dev Consultant<br/><b>Freelance</b><br/><i>Flutter, KMP/CMP &amp; Multi-Module</i>"]
     E5["<b>2026 – Present</b><br/>Mobile &amp; Android Dev<br/><b>Devo Inv</b><br/><i>Flutter Migration &amp; CI/CD</i>"]
 
@@ -303,6 +328,9 @@ flowchart LR
     </a>
     <a href="mailto:ibrahemkhalil205@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-ibrahemkhalil205@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <a href="https://play.google.com/store/apps/dev?id=5234512184934769300">
+      <img src="https://img.shields.io/badge/Google_Play-30_Live_Apps-3DDC84?style=for-the-badge&logo=google-play&logoColor=black" alt="Google Play" />
     </a>
     <a href="https://github.com/ibrahemk">
       <img src="https://img.shields.io/badge/GitHub-@ibrahemk-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
